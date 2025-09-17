@@ -1,35 +1,59 @@
-# Todo List Améliorée 📝
+# Enhanced Todo List 📝
 
-Une application de gestion de tâches moderne développée avec Bootstrap et jQuery.
+A modern task management application built with Bootstrap and jQuery, featuring a sleek dark/light theme and responsive design.
 
-## 🚀 Fonctionnalités
+## 🚀 Features
 
-- ✅ Interface responsive avec Bootstrap
-- ✅ Ajout et suppression de tâches
-- ✅ Thème sombre/clair
-- ✅ Stockage local des données
-- ✅ Animations fluides
+- ✅ **Responsive Interface** - Works perfectly on all devices
+- ✅ **Task Management** - Add, complete, and delete tasks with smooth animations
+- ✅ **Dark/Light Theme** - Toggle between themes with persistent preference
+- ✅ **Local Storage** - Your tasks are saved automatically
+- ✅ **Smart Text Handling** - Long words wrap properly without breaking layout
+- ✅ **Clean Design** - Minimalist interface with Bootstrap components
 
-## 🛠️ Technologies utilisées
+## 🛠️ Technologies
 
-- HTML5 & CSS3
-- Bootstrap 5.3
-- jQuery 3.7
-- Bootstrap Icons
+- **HTML5 & CSS3** - Modern web standards
+- **Bootstrap 5.3** - Responsive UI framework
+- **jQuery 3.7** - DOM manipulation and animations
+- **Bootstrap Icons** - Beautiful icon set
+- **LocalStorage API** - Client-side data persistence
 
-## 📦 Installation
+## 📦 Getting Started
 
-1. Cloner le repository
-2. Ouvrir `index.html` dans votre navigateur
+1. Clone this repository
+   ```bash
+   git clone https://github.com/arnaudleduc/todo-list-amelioree.git
+   ```
+2. Open `index.html` in your browser
+3. Start adding your tasks!
 
-## 🎯 Objectifs pédagogiques
+## 💡 Learning Objectives
 
-Ce projet a été conçu pour apprendre :
-- Les composants Bootstrap
-- La manipulation du DOM avec jQuery
-- Le stockage local (localStorage)
-- Les bonnes pratiques en JavaScript
+This project demonstrates:
+- **Bootstrap Components** - Cards, forms, navigation, responsive grid
+- **jQuery DOM Manipulation** - Event handling, animations, selectors
+- **CSS Flexbox** - Sticky footer implementation
+- **Local Storage** - Data persistence without backend
+- **Responsive Design** - Mobile-first approach
+- **Theme Management** - Dynamic CSS class manipulation
 
-## 📝 Statut
+## 🎨 Design Highlights
 
-🔨 En cours de développement...
+- **Sticky Footer** - Always positioned correctly regardless of content
+- **Smooth Animations** - Fade in/out effects for better UX
+- **Theme Consistency** - All components adapt to dark/light mode
+- **Word Wrapping** - Prevents layout breaking with long text
+- **Accessible Design** - Proper contrast ratios and semantic HTML
+
+## 📱 Browser Support
+
+Works on all modern browsers including:
+- Chrome/Chromium
+- Firefox
+- Safari
+- Edge
+
+---
+
+Made with ❤️ by **Arnaud L.**
