@@ -1,0 +1,14 @@
+# Dossiers et fichiers à ignorer
+node_modules/
+.DS_Store
+.env
+*.log
+
+# Fichiers temporaires de l'éditeur
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache
+.cache/
